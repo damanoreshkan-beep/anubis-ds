@@ -1,6 +1,6 @@
 {
     "name": "@anubis/ds",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Anubis World — design system. Source-of-truth tokens.json compiles to a Tailwind preset, CSS variables, theme classes, and React components built on shadcn/ui + Radix Primitives.",
     "private": true,
     "type": "module",
@@ -25,11 +25,13 @@
         "./styles/animations": "./dist/animations.css",
         "./tokens": "./dist/tokens.json",
         "./styles/fonts": "./dist/fonts.css",
+        "./scope-globals": "./scope-globals.mjs",
         "./dist/*": "./dist/*",
         "./package.json": "./package.json"
     },
     "files": [
         "tokens.json",
+        "scope-globals.mjs",
         "dist/"
     ],
     "scripts": {
